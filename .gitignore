@@ -1,0 +1,11 @@
+# Environments
+.env
+__pycache__/
+*.pyc
+
+# Databases & Caches
+nevup_memory.db
+eval_cache.json
+
+# OS generated files
+.DS_Store

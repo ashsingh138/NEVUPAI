@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Maps the SQLite database to your host machine so memory survives a container restart
+      - ./nevup_memory.db:/app/nevup_memory.db
+    environment:
+      # Injects your API key into the container for the LLM
+      - GEMINI_API_KEY=${GEMINI_API_KEY}

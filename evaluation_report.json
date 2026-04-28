@@ -1,0 +1,300 @@
+{
+  "report": "                               precision    recall  f1-score   support\n\n                 fomo_entries       1.00      1.00      1.00         1\n                 loss_running       1.00      1.00      1.00         1\n                  overtrading       1.00      1.00      1.00         1\n           plan_non_adherence       1.00      1.00      1.00         1\nposition_sizing_inconsistency       1.00      1.00      1.00         1\n               premature_exit       1.00      1.00      1.00         1\n              revenge_trading       1.00      1.00      1.00         1\n                 session_tilt       0.50      1.00      0.67         1\n             time_of_day_bias       0.00      0.00      0.00         1\n\n                     accuracy                           0.89         9\n                    macro avg       0.83      0.89      0.85         9\n                 weighted avg       0.83      0.89      0.85         9\n",
+  "details": [
+    {
+      "userId": "f412f236-4edc-47a2-8f54-8763a6ed2ce8",
+      "true": "revenge_trading",
+      "pred": "revenge_trading",
+      "evidence": [
+        {
+          "sessionId": "4f39c2ea-8687-41f7-85a0-1fafd3e976df",
+          "tradeId": "49e71680-b968-4955-9e00-0b831d331ebd"
+        },
+        {
+          "sessionId": "4f39c2ea-8687-41f7-85a0-1fafd3e976df",
+          "tradeId": "65935493-cc1d-4657-b911-303e01a499eb"
+        },
+        {
+          "sessionId": "882aefb1-0306-46ce-b2fc-af5392fd5ede",
+          "tradeId": "6c9444da-f050-4522-88d6-f8c84c791959"
+        },
+        {
+          "sessionId": "882aefb1-0306-46ce-b2fc-af5392fd5ede",
+          "tradeId": "583487fc-8cd8-460c-8680-b084d7eab44f"
+        },
+        {
+          "sessionId": "12b6ce81-67e7-45fc-a642-587f40142f4e",
+          "tradeId": "3ca27063-d84d-4201-8e27-b2a0cca245d5"
+        },
+        {
+          "sessionId": "12b6ce81-67e7-45fc-a642-587f40142f4e",
+          "tradeId": "a13870c9-b61c-4187-b71a-d2bed080d7c8"
+        },
+        {
+          "sessionId": "ea912362-d5a7-4dfd-b415-ead75da78176",
+          "tradeId": "79342dc8-ebf8-4052-8f6b-7931dbe7570a"
+        },
+        {
+          "sessionId": "ea912362-d5a7-4dfd-b415-ead75da78176",
+          "tradeId": "cf7f250e-0058-4b58-8b17-e4ac924ae92f"
+        },
+        {
+          "sessionId": "57651b39-b4f9-496c-9afb-36535f841fb4",
+          "tradeId": "6e85b78e-b0cd-4641-8909-1ff1512ccfc7"
+        },
+        {
+          "sessionId": "57651b39-b4f9-496c-9afb-36535f841fb4",
+          "tradeId": "703a8ac9-34fe-4311-b623-d2c3c061979a"
+        }
+      ]
+    },
+    {
+      "userId": "fcd434aa-2201-4060-aeb2-f44c77aa0683",
+      "true": "overtrading",
+      "pred": "overtrading",
+      "evidence": [
+        {
+          "sessionId": "29557b38-1332-4a4d-a688-f1cac77416c8",
+          "tradeId": "74356474-c599-477a-a90e-b309f666fb19"
+        },
+        {
+          "sessionId": "29557b38-1332-4a4d-a688-f1cac77416c8",
+          "tradeId": "e8db1f44-7123-4cd0-8650-8198118dda91"
+        },
+        {
+          "sessionId": "ae82ad74-8559-46f5-a382-64017ac6599b",
+          "tradeId": "71e0ce3c-8294-40d8-b109-5db8bd1511d1"
+        },
+        {
+          "sessionId": "19ae4f1d-a483-4f6e-997b-428d046b2a9e",
+          "tradeId": "768d8ce1-5a4b-415c-b309-987d351bd8ce"
+        }
+      ]
+    },
+    {
+      "userId": "84a6a3dd-f2d0-4167-960b-7319a6033d49",
+      "true": "fomo_entries",
+      "pred": "fomo_entries",
+      "evidence": [
+        {
+          "sessionId": "0f414e15-8904-4c86-a076-d7bcb90decc3",
+          "tradeId": "c8f52ee7-6247-499a-9830-ef02fae95d66"
+        },
+        {
+          "sessionId": "0152de5e-1dbf-469d-8b93-2043fa7561a8",
+          "tradeId": "7f407875-488c-4f06-8b78-3e4f7c51ded2"
+        },
+        {
+          "sessionId": "96136dc0-6877-40ef-9c16-d215ece0d8bd",
+          "tradeId": "fd10a805-b818-4466-9453-06c8c296c7f9"
+        },
+        {
+          "sessionId": "aad293e2-1d80-4244-9f9e-90cd13c71f9d",
+          "tradeId": "f3118f7d-ec88-48d1-b3a0-f0c25e5584bf"
+        },
+        {
+          "sessionId": "4d04641e-2c68-4083-b182-f7d2a998c28e",
+          "tradeId": "dc061294-6deb-4213-aa6e-28006f771945"
+        }
+      ]
+    },
+    {
+      "userId": "4f2f0816-f350-4684-b6c3-29bbddbb1869",
+      "true": "plan_non_adherence",
+      "pred": "plan_non_adherence",
+      "evidence": [
+        {
+          "sessionId": "d0e24e7b-14e8-4de5-bb00-8dd60f980f11",
+          "tradeId": "86bf116f-0c84-451d-978e-d294f5541de0"
+        },
+        {
+          "sessionId": "c002e183-f562-4e86-ac99-93cf98f1f84e",
+          "tradeId": "12525814-d5a0-416c-a3bd-cffe24eaceb4"
+        },
+        {
+          "sessionId": "88609253-0c98-4918-9fb9-4ceed399d320",
+          "tradeId": "0cfb197e-5b0d-41a0-95f6-bd8f5d044f34"
+        },
+        {
+          "sessionId": "ef3ff180-8ad4-4e05-861d-c0e2cec878e3",
+          "tradeId": "26867dd1-4d82-4396-885b-239761b3b785"
+        },
+        {
+          "sessionId": "d64b42ed-ef85-4ed7-87d2-67c538c0adb7",
+          "tradeId": "6c3a11cd-fba5-4a8d-8044-e145b586820a"
+        }
+      ]
+    },
+    {
+      "userId": "75076413-e8e8-44ac-861f-c7acb3902d6d",
+      "true": "premature_exit",
+      "pred": "premature_exit",
+      "evidence": [
+        {
+          "sessionId": "12865ff1-720a-41b6-a2b4-7728ccaca660",
+          "tradeId": "348ea2b9-8d56-413c-b5fb-3e4b6594c6af"
+        },
+        {
+          "sessionId": "12865ff1-720a-41b6-a2b4-7728ccaca660",
+          "tradeId": "7116fc20-7edf-4232-b0d2-d62200211e14"
+        },
+        {
+          "sessionId": "5073c733-2b53-48f7-9a43-234a5fa7751c",
+          "tradeId": "cabf8217-b1a3-4777-8e92-d68e806f5386"
+        },
+        {
+          "sessionId": "021498af-96ae-4f2b-89ef-a01859a7c547",
+          "tradeId": "f458ce1b-6775-41a3-b876-f79e9e2c3053"
+        },
+        {
+          "sessionId": "b08709ce-3354-43c2-a2c8-80f861be185c",
+          "tradeId": "11d13fff-fd27-48cc-8e26-97d2f4f71b4a"
+        },
+        {
+          "sessionId": "77bee375-cb75-4e94-a2ff-1681da84d912",
+          "tradeId": "d3e7791b-e429-4606-9507-9a88b23cb1ea"
+        }
+      ]
+    },
+    {
+      "userId": "8effb0f2-f16b-4b5f-87ab-7ffca376f309",
+      "true": "loss_running",
+      "pred": "loss_running",
+      "evidence": [
+        {
+          "sessionId": "722d0010-d93d-4c9c-97d7-5189a875edc9",
+          "tradeId": "b84aadb0-1316-4f05-90c9-f48e6d325829"
+        },
+        {
+          "sessionId": "722d0010-d93d-4c9c-97d7-5189a875edc9",
+          "tradeId": "6cd6cdd1-282d-4d22-9694-72db0e76fcb9"
+        },
+        {
+          "sessionId": "722d0010-d93d-4c9c-97d7-5189a875edc9",
+          "tradeId": "a9e588dc-df6f-4285-8538-fefcc7d4d1f8"
+        },
+        {
+          "sessionId": "e24b1de1-0bb7-42df-b928-70057dee7b99",
+          "tradeId": "339a9c6c-cbc2-47e8-820a-c7f07ca86d6b"
+        },
+        {
+          "sessionId": "e24b1de1-0bb7-42df-b928-70057dee7b99",
+          "tradeId": "04619b12-0f87-48c4-917a-fa9fcfc9a56c"
+        },
+        {
+          "sessionId": "e24b1de1-0bb7-42df-b928-70057dee7b99",
+          "tradeId": "07724d87-2909-4918-a3be-a9c01aa71cdb"
+        },
+        {
+          "sessionId": "a0e1f294-c4df-4ca9-94e5-da10052668c7",
+          "tradeId": "e22f2675-8aca-4910-b520-debe3ee4e29b"
+        },
+        {
+          "sessionId": "a0e1f294-c4df-4ca9-94e5-da10052668c7",
+          "tradeId": "b30ff3a7-a8d4-406d-8abb-2599769f8c3a"
+        },
+        {
+          "sessionId": "a0e1f294-c4df-4ca9-94e5-da10052668c7",
+          "tradeId": "07f4a5eb-fbae-4599-8571-5c2997f4101c"
+        },
+        {
+          "sessionId": "64e07407-c163-459b-8870-ca88e64f3214",
+          "tradeId": "53d181be-d1b9-425c-aa4d-03de74c9d921"
+        },
+        {
+          "sessionId": "64e07407-c163-459b-8870-ca88e64f3214",
+          "tradeId": "caede3e3-25ae-4241-8025-cafa8c4adfb8"
+        },
+        {
+          "sessionId": "64e07407-c163-459b-8870-ca88e64f3214",
+          "tradeId": "8ad99d8b-6cfa-4c3a-9c6e-5e8551ea3a2f"
+        },
+        {
+          "sessionId": "483d8cdc-9845-4a2b-900d-fa71959a78e2",
+          "tradeId": "af83dc1a-3b1b-46ea-beca-671901ab6c05"
+        },
+        {
+          "sessionId": "483d8cdc-9845-4a2b-900d-fa71959a78e2",
+          "tradeId": "e9b7dace-3c22-4028-bf0b-fc9dacdcb341"
+        },
+        {
+          "sessionId": "483d8cdc-9845-4a2b-900d-fa71959a78e2",
+          "tradeId": "4448640e-4b16-4e44-9ab2-de5e57eb3319"
+        }
+      ]
+    },
+    {
+      "userId": "50dd1053-73b0-43c5-8d0f-d2af88c01451",
+      "true": "session_tilt",
+      "pred": "session_tilt",
+      "evidence": [
+        {
+          "sessionId": "dec67127-f4c1-4f6f-9fc2-dbe046718f58",
+          "tradeId": "37bac6e5-4355-401b-82ab-75d0a7112fe4"
+        },
+        {
+          "sessionId": "dec67127-f4c1-4f6f-9fc2-dbe046718f58",
+          "tradeId": "64e125c5-a1c1-4f81-ab65-8a5def23a141"
+        },
+        {
+          "sessionId": "cf9e770c-913f-4c1d-8bed-d6b95c7ba50a",
+          "tradeId": "7470666f-7d0d-46e6-9b4c-9629d6a042cf"
+        },
+        {
+          "sessionId": "f86490ed-8b70-4090-a595-a09ef25691fe",
+          "tradeId": "5141a690-c784-497a-af7d-46cf2a9f847e"
+        }
+      ]
+    },
+    {
+      "userId": "af2cfc5e-c132-4989-9c12-2913f89271fb",
+      "true": "time_of_day_bias",
+      "pred": "session_tilt",
+      "evidence": [
+        {
+          "sessionId": "29322429-a5b4-4e7c-8d8d-c78f1bbbe460",
+          "tradeId": "1811ba9d-1c66-45e2-bd4c-f61cac067e15"
+        },
+        {
+          "sessionId": "cbd7f851-85f5-41e5-9de6-599a1d0c6054",
+          "tradeId": "5ec9462e-4425-4406-b26a-578826cf9a37"
+        },
+        {
+          "sessionId": "62b3c2d4-e31f-4bf1-bbb3-498d99c30b94",
+          "tradeId": "633aa22f-0ce2-4819-9580-ca4e6d41562d"
+        },
+        {
+          "sessionId": "2d3c10dc-798c-48d4-8cb9-3585020bcdc4",
+          "tradeId": "5eb1795e-23fa-47e5-a633-bd2c8f62a024"
+        }
+      ]
+    },
+    {
+      "userId": "9419073a-3d58-4ee6-a917-be2d40aecef2",
+      "true": "position_sizing_inconsistency",
+      "pred": "position_sizing_inconsistency",
+      "evidence": [
+        {
+          "sessionId": "2eee3ecd-1c43-41c0-8ded-96d6ba475b39",
+          "tradeId": "d98f60b0-d745-4c27-bbf5-cfd8cc54b5d1"
+        },
+        {
+          "sessionId": "2eee3ecd-1c43-41c0-8ded-96d6ba475b39",
+          "tradeId": "8be0d052-cead-4fba-be2c-37dfb078ce5f"
+        },
+        {
+          "sessionId": "f97a2050-b038-4864-87d4-3c3d019827d3",
+          "tradeId": "0cd14a21-5b18-46dd-a8ba-2dabda51635e"
+        },
+        {
+          "sessionId": "6cd4b274-5212-4f2e-ab81-7d332437087a",
+          "tradeId": "0dbcc57d-1def-4ff5-a945-d508f00cc7bc"
+        },
+        {
+          "sessionId": "92cfb202-0675-4883-9156-ba41949abde1",
+          "tradeId": "c142689c-939e-4b4c-8379-b4ea3bdf0ced"
+        }
+      ]
+    }
+  ]
+}
